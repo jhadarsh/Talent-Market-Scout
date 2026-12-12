@@ -1,0 +1,3 @@
+Q: What specific type of engineer are you looking to hire (e.g., Software, Mechanical, Civil)?
+Q: Are you looking at a specific city or metro area in Texas (such as Austin, Dallas, or Houston)?
+A: Software engineer, mid-level, Austin only, report pay in USD

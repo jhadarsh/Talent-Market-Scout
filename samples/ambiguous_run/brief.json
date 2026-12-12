@@ -1,0 +1,1021 @@
+{
+  "summary": "The talent market for mid-level software engineers in Austin shows sustained employer hiring activity with substantial newly posted roles. Core programming expertise and foundational software engineering practices lead hiring criteria across active organizations. Disclosed compensation benchmarks indicate attractive reward levels for qualified professionals.",
+  "insights": [
+    {
+      "evidence_key": "recency",
+      "finding": "68 of 137 postings are from the last 7 days.",
+      "confidence": "High",
+      "supporting_postings": 68,
+      "evidence_ids": [
+        "5996272974",
+        "5996272946",
+        "5994772344",
+        "5996233668",
+        "5994422570",
+        "5996234281",
+        "5994772126",
+        "5993502432",
+        "5993502929",
+        "5993502952"
+      ]
+    },
+    {
+      "evidence_key": "employers",
+      "finding": "Most active advertiser: Charles Schwab, with 12 of 137 postings.",
+      "confidence": "Low",
+      "supporting_postings": 12,
+      "evidence_ids": [
+        "5996234281",
+        "5991299887",
+        "5991300544",
+        "5994772061",
+        "5998074900",
+        "5996249524",
+        "5991300344",
+        "5996234539",
+        "5981925193",
+        "5991317887"
+      ]
+    },
+    {
+      "evidence_key": "salary",
+      "finding": "Median disclosed pay is USD 169,050 a year; 22 of 137 postings disclose pay.",
+      "confidence": "Low",
+      "supporting_postings": 22,
+      "evidence_ids": [
+        "5996272974",
+        "5996272946",
+        "5975947797",
+        "5994422570",
+        "5989004465",
+        "5968756436",
+        "5995890529",
+        "5997432173",
+        "5971557628",
+        "5999028462"
+      ]
+    },
+    {
+      "evidence_key": "skill:Java",
+      "finding": "Java appears in 13 of 137 postings.",
+      "confidence": "Low",
+      "supporting_postings": 13,
+      "evidence_ids": [
+        "5996234281",
+        "5991299887",
+        "5991300544",
+        "5989972318",
+        "5998545109",
+        "5988264055",
+        "5976263790",
+        "5991300344",
+        "5995395252",
+        "5989683905"
+      ]
+    }
+  ],
+  "recommendations": {
+    "suggested_title": "Mid-Level Software Engineer",
+    "salary_band": "USD 138,750 to USD 191,300 per year",
+    "top_skills": [
+      "Java",
+      "Software Development",
+      ".NET",
+      "Software Design",
+      "C++"
+    ]
+  },
+  "hiring_outlook": "Competitive",
+  "outlook_reason": "Postings measure demand only, showing multiple employers actively competing for the same technical profiles.",
+  "request": {
+    "text": "Engineer, Texas",
+    "role": "Software engineer",
+    "location": "Austin, Texas",
+    "country": "us"
+  },
+  "market": {
+    "matching_ads_reported": 1034,
+    "postings_analysed": 137,
+    "posted_last_7_days": 68,
+    "top_employers": [
+      {
+        "name": "Charles Schwab",
+        "postings": 12
+      },
+      {
+        "name": "Elastic",
+        "postings": 12
+      },
+      {
+        "name": "Oracle",
+        "postings": 8
+      },
+      {
+        "name": "Oracle Corporation",
+        "postings": 7
+      },
+      {
+        "name": "Capital One",
+        "postings": 6
+      }
+    ],
+    "salary": {
+      "total": 137,
+      "disclosed": 22,
+      "disclosed_pct": 16.1,
+      "median": 169050,
+      "p25": 138750,
+      "p75": 191300,
+      "currency": "USD",
+      "period": "year"
+    },
+    "top_skills": [
+      {
+        "skill": "Java",
+        "postings": 13
+      },
+      {
+        "skill": "Software Development",
+        "postings": 11
+      },
+      {
+        "skill": ".NET",
+        "postings": 7
+      },
+      {
+        "skill": "Software Design",
+        "postings": 7
+      },
+      {
+        "skill": "C++",
+        "postings": 6
+      },
+      {
+        "skill": "Debugging",
+        "postings": 6
+      },
+      {
+        "skill": "Python",
+        "postings": 6
+      },
+      {
+        "skill": "Software Architecture",
+        "postings": 6
+      },
+      {
+        "skill": "Troubleshooting",
+        "postings": 6
+      },
+      {
+        "skill": "Cloud",
+        "postings": 5
+      }
+    ]
+  },
+  "run_notes": {
+    "questions_asked": [
+      "What specific type of engineer are you looking to hire (e.g., Software, Mechanical, Civil)?",
+      "Are you looking at a specific city or metro area in Texas (such as Austin, Dallas, or Houston)?"
+    ],
+    "answers_given": "Software engineer, mid-level, Austin only, report pay in USD",
+    "postings_fetched": 150,
+    "postings_analysed": 137,
+    "api_calls": 3,
+    "retries": 0,
+    "api_errors": {},
+    "search_log": [
+      "Search 1: 3 API call(s), 137 unique relevant postings so far."
+    ],
+    "assumptions": [
+      "Pay shown in USD per year; salary is the midpoint of each ad's range.",
+      "Hourly values are multiplied by 2,080 and monthly values by 12 (see README for cut-offs).",
+      "115 salaries estimated by Adzuna were excluded from pay statistics.",
+      "Skills come from short description snippets, so frequencies understate real demand."
+    ],
+    "data_source": "Adzuna Jobs API"
+  },
+  "sources": [
+    {
+      "id": "5996272974",
+      "title": "Confluent - Staff Software Engineer - Infrastructure",
+      "company": "IBM",
+      "url": "https://www.adzuna.com/land/ad/5996272974?se=xN57idz18RGWe_3eDzPfFg&utm_medium=api&utm_source=0991fa51&v=96E9191A544DCEB7979027C4FDFF5A0AE27FFAC3"
+    },
+    {
+      "id": "5996272946",
+      "title": "Confluent Senior Software Engineer II, Secure Compute",
+      "company": "IBM",
+      "url": "https://www.adzuna.com/land/ad/5996272946?se=xN57idz18RGWe_3eDzPfFg&utm_medium=api&utm_source=0991fa51&v=94B383DE8325A9C39CCF333A8B7EE119C0489865"
+    },
+    {
+      "id": "5975947797",
+      "title": "Software Engineer",
+      "company": "Jobot",
+      "url": "https://www.adzuna.com/land/ad/5975947797?se=xN57idz18RGWe_3eDzPfFg&utm_medium=api&utm_source=0991fa51&v=552896D87FD9D60CFF2150A35E2C623E5F495EBB"
+    },
+    {
+      "id": "5994772344",
+      "title": "Architect Software Engineer",
+      "company": "Housecall Pro",
+      "url": "https://www.adzuna.com/land/ad/5994772344?se=xN57idz18RGWe_3eDzPfFg&utm_medium=api&utm_source=0991fa51&v=C11A5FAE4B6AAFF39AF06DC56F21F5CA57700F16"
+    },
+    {
+      "id": "5996233668",
+      "title": "Staff Software Engineer",
+      "company": "dbt Labs",
+      "url": "https://www.adzuna.com/land/ad/5996233668?se=xN57idz18RGWe_3eDzPfFg&utm_medium=api&utm_source=0991fa51&v=3DEFFA7812012CFBA687245655CD15B220ED94EE"
+    },
+    {
+      "id": "5994422570",
+      "title": "Principal Software Engineer",
+      "company": "Jobot",
+      "url": "https://www.adzuna.com/land/ad/5994422570?se=xN57idz18RGWe_3eDzPfFg&utm_medium=api&utm_source=0991fa51&v=63B44792F286656440A774E891C2791392ECF23C"
+    },
+    {
+      "id": "5996234281",
+      "title": "Java Software Engineer",
+      "company": "Charles Schwab",
+      "url": "https://www.adzuna.com/land/ad/5996234281?se=xN57idz18RGWe_3eDzPfFg&utm_medium=api&utm_source=0991fa51&v=6B23EBF7B3E6CA10ED4D4CC0117ACDF812452A3F"
+    },
+    {
+      "id": "5994772126",
+      "title": "Senior Staff Software Engineer",
+      "company": "Housecall Pro",
+      "url": "https://www.adzuna.com/land/ad/5994772126?se=xN57idz18RGWe_3eDzPfFg&utm_medium=api&utm_source=0991fa51&v=B14081EA222F3655A8E80195BA2BD0D1AD89608E"
+    },
+    {
+      "id": "5988225894",
+      "title": "Senior Software Engineer, Orchestration",
+      "company": "dbt Labs",
+      "url": "https://www.adzuna.com/land/ad/5988225894?se=xN57idz18RGWe_3eDzPfFg&utm_medium=api&utm_source=0991fa51&v=40AC158D593C42797A60AA3CA9BF05CACFA93097"
+    },
+    {
+      "id": "5977580690",
+      "title": "Full Stack Software Engineer (part-time work from home) - AI Trainer",
+      "company": "DataAnnotation",
+      "url": "https://www.adzuna.com/land/ad/5977580690?se=xN57idz18RGWe_3eDzPfFg&utm_medium=api&utm_source=0991fa51&v=FD1E117941152EC4394540D6CD25CA4B66ABFCB7"
+    },
+    {
+      "id": "5989975507",
+      "title": "Wireless Software Engineer",
+      "company": "Congensys Corp.",
+      "url": "https://www.adzuna.com/land/ad/5989975507?se=xN57idz18RGWe_3eDzPfFg&utm_medium=api&utm_source=0991fa51&v=91BA12CB8BF56908C76BBE14509DDDABC0A4688E"
+    },
+    {
+      "id": "5989978241",
+      "title": "Wireless Software Engineer",
+      "company": "Rapsys Technologies",
+      "url": "https://www.adzuna.com/land/ad/5989978241?se=xN57idz18RGWe_3eDzPfFg&utm_medium=api&utm_source=0991fa51&v=C4BF270DDF0C38184876F591398B439EE3CED0D8"
+    },
+    {
+      "id": "5989973342",
+      "title": "Principal Platform Software Engineer",
+      "company": "Oracle Corporation",
+      "url": "https://www.adzuna.com/land/ad/5989973342?se=xN57idz18RGWe_3eDzPfFg&utm_medium=api&utm_source=0991fa51&v=EFC2A2323786B7266FDF7ED056E9DC8A0D0A0D77"
+    },
+    {
+      "id": "5993502432",
+      "title": "Principal Software Engineer - Search Infra",
+      "company": "Elastic",
+      "url": "https://www.adzuna.com/land/ad/5993502432?se=xN57idz18RGWe_3eDzPfFg&utm_medium=api&utm_source=0991fa51&v=143F062D15A00E37DEAE033D9EA211AF161881F6"
+    },
+    {
+      "id": "5983861164",
+      "title": "Senior Principal Software Engineer, Ruby",
+      "company": "Procore",
+      "url": "https://www.adzuna.com/land/ad/5983861164?se=xN57idz18RGWe_3eDzPfFg&utm_medium=api&utm_source=0991fa51&v=0E915A38469B2F13FCC57070AB52C9D2EE30B7DF"
+    },
+    {
+      "id": "5983862005",
+      "title": "Senior Software Engineer, AI Platform",
+      "company": "Procore",
+      "url": "https://www.adzuna.com/land/ad/5983862005?se=xN57idz18RGWe_3eDzPfFg&utm_medium=api&utm_source=0991fa51&v=C275CC30AA5BAD6F0F8A3EC4C749C433DE1E0F87"
+    },
+    {
+      "id": "5993502929",
+      "title": "Principal Software Engineer - Vector Search",
+      "company": "Elastic",
+      "url": "https://www.adzuna.com/land/ad/5993502929?se=xN57idz18RGWe_3eDzPfFg&utm_medium=api&utm_source=0991fa51&v=CFC48408EA3402BB00CE815EBE30832C75976575"
+    },
+    {
+      "id": "5983861431",
+      "title": "Principal Software Engineer - Infrastructure Platform",
+      "company": "Procore",
+      "url": "https://www.adzuna.com/land/ad/5983861431?se=xN57idz18RGWe_3eDzPfFg&utm_medium=api&utm_source=0991fa51&v=526FDBD496880D831B4C5DF210C01FD9B3377E0A"
+    },
+    {
+      "id": "5993502952",
+      "title": "Senior Software Engineer - Performance Tuning",
+      "company": "Elastic",
+      "url": "https://www.adzuna.com/land/ad/5993502952?se=xN57idz18RGWe_3eDzPfFg&utm_medium=api&utm_source=0991fa51&v=93D269F7C53DA35572CB8DA0CDD24A277DA78FBB"
+    },
+    {
+      "id": "5993502930",
+      "title": "Principal Software Engineer - Performance Tuning",
+      "company": "Elastic",
+      "url": "https://www.adzuna.com/land/ad/5993502930?se=xN57idz18RGWe_3eDzPfFg&utm_medium=api&utm_source=0991fa51&v=A1E9C53351C9B56FA4BD63F782B1AAED74743185"
+    },
+    {
+      "id": "5993502129",
+      "title": "Principal Software Engineer - Storage Engine",
+      "company": "Elastic",
+      "url": "https://www.adzuna.com/land/ad/5993502129?se=xN57idz18RGWe_3eDzPfFg&utm_medium=api&utm_source=0991fa51&v=354CB57DB135CD2BED195115F74160853AF67241"
+    },
+    {
+      "id": "5993502878",
+      "title": "Senior Software Engineer - Vector Search",
+      "company": "Elastic",
+      "url": "https://www.adzuna.com/land/ad/5993502878?se=xN57idz18RGWe_3eDzPfFg&utm_medium=api&utm_source=0991fa51&v=4E3022AD0CD6F3F8250A8D6EFB7F10D65D6557B9"
+    },
+    {
+      "id": "5988076392",
+      "title": "C++ Software Engineer- Global Market Maker",
+      "company": "Oxford Knight",
+      "url": "https://www.adzuna.com/land/ad/5988076392?se=xN57idz18RGWe_3eDzPfFg&utm_medium=api&utm_source=0991fa51&v=A47EFB34E7079FFAE32AF0BA36331256885018D6"
+    },
+    {
+      "id": "5998555187",
+      "title": "Senior Integration Software Engineer",
+      "company": "Apex Systems",
+      "url": "https://www.adzuna.com/land/ad/5998555187?se=xN57idz18RGWe_3eDzPfFg&utm_medium=api&utm_source=0991fa51&v=744AA0AD3B85667B5DBBE1204EB198EB71ECD8BF"
+    },
+    {
+      "id": "5963697715",
+      "title": "Software Engineer(C,C++)",
+      "company": "CompNova",
+      "url": "https://www.adzuna.com/land/ad/5963697715?se=xN57idz18RGWe_3eDzPfFg&utm_medium=api&utm_source=0991fa51&v=3CEE7D215AF35BAFF565650B88900B280D97993A"
+    },
+    {
+      "id": "5993502239",
+      "title": "Senior Software Engineer II, Cloud Security",
+      "company": "Qualia",
+      "url": "https://www.adzuna.com/land/ad/5993502239?se=xN57idz18RGWe_3eDzPfFg&utm_medium=api&utm_source=0991fa51&v=DE371EC2646B14B89A621D506D840C062346E524"
+    },
+    {
+      "id": "6000390924",
+      "title": "Senior Software Engineer, Core Infrastructure",
+      "company": "Oracle Corporation",
+      "url": "https://www.adzuna.com/land/ad/6000390924?se=xN57idz18RGWe_3eDzPfFg&utm_medium=api&utm_source=0991fa51&v=610BFEC149054D3406B2FDDEB7682F532A717059"
+    },
+    {
+      "id": "5991299887",
+      "title": "Senior Lead Software Engineer – Java/Backend",
+      "company": "Charles Schwab",
+      "url": "https://www.adzuna.com/land/ad/5991299887?se=xN57idz18RGWe_3eDzPfFg&utm_medium=api&utm_source=0991fa51&v=99B7704A9EDC575E3E070025EE5F6BB236B24D54"
+    },
+    {
+      "id": "5991300544",
+      "title": "Senior Software Engineer – Java & API Security",
+      "company": "Charles Schwab",
+      "url": "https://www.adzuna.com/land/ad/5991300544?se=xN57idz18RGWe_3eDzPfFg&utm_medium=api&utm_source=0991fa51&v=01EA821FD4F5CDBABC425E8D96E3AE8419576541"
+    },
+    {
+      "id": "5990067081",
+      "title": "Senior Application Software Engineer, NetSuite SuiteBilling",
+      "company": "Oracle Corporation",
+      "url": "https://www.adzuna.com/land/ad/5990067081?se=xN57idz18RGWe_3eDzPfFg&utm_medium=api&utm_source=0991fa51&v=7018C095B956293E2317F2609264D3D4F4850588"
+    },
+    {
+      "id": "5993502454",
+      "title": "Senior Software Engineer - Query Engine, Database Internals",
+      "company": "Elastic",
+      "url": "https://www.adzuna.com/land/ad/5993502454?se=xN57idz18RGWe_3eDzPfFg&utm_medium=api&utm_source=0991fa51&v=99D2D7FFF21737EECED8FF5FFB35EEFB606A74C4"
+    },
+    {
+      "id": "5993502328",
+      "title": "Senior Software Engineer - IAM - Control Plane - Platform",
+      "company": "Elastic",
+      "url": "https://www.adzuna.com/land/ad/5993502328?se=xN57idz18RGWe_3eDzPfFg&utm_medium=api&utm_source=0991fa51&v=4AC12E959452FCBA8D6283890BF36877E89153B7"
+    },
+    {
+      "id": "5993502250",
+      "title": "Senior Software Engineer - Serverless - Platform Control Plane",
+      "company": "Elastic",
+      "url": "https://www.adzuna.com/land/ad/5993502250?se=xN57idz18RGWe_3eDzPfFg&utm_medium=api&utm_source=0991fa51&v=B075FECBF172DF683EFE8580E2ABE7C930079B34"
+    },
+    {
+      "id": "5993502921",
+      "title": "Principal Software Engineer I - Platform Billing Core",
+      "company": "Elastic",
+      "url": "https://www.adzuna.com/land/ad/5993502921?se=xN57idz18RGWe_3eDzPfFg&utm_medium=api&utm_source=0991fa51&v=9A7F32B82F8081DB3C7555071562106C78A3BD3D"
+    },
+    {
+      "id": "5993502915",
+      "title": "Senior Software Engineer - Storage Engine, Database Internals",
+      "company": "Elastic",
+      "url": "https://www.adzuna.com/land/ad/5993502915?se=xN57idz18RGWe_3eDzPfFg&utm_medium=api&utm_source=0991fa51&v=1965E74F243C9E5847C4F31B1397E8E4A77B62BD"
+    },
+    {
+      "id": "5963355421",
+      "title": "Senior Staff Software Engineer, Browser (New Products)",
+      "company": "Mozilla",
+      "url": "https://www.adzuna.com/land/ad/5963355421?se=xN57idz18RGWe_3eDzPfFg&utm_medium=api&utm_source=0991fa51&v=3CD0B1012C0D686C1496976E884B3673BA11EAC8"
+    },
+    {
+      "id": "5989004465",
+      "title": "Software Engineer",
+      "company": "Tek Ninjas",
+      "url": "https://www.adzuna.com/details/5989004465?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5964988857",
+      "title": "Software Engineer",
+      "company": "h2o.ai",
+      "url": "https://www.adzuna.com/details/5964988857?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5989972318",
+      "title": "Full Stack Software Engineer - AI @ Austin, TX",
+      "company": "VBEST Software Inc",
+      "url": "https://www.adzuna.com/land/ad/5989972318?se=xN57idz18RGWe_3eDzPfFg&utm_medium=api&utm_source=0991fa51&v=0EE534083602471584BA0E3749A6D2D221F8DBAE"
+    },
+    {
+      "id": "5998545109",
+      "title": "Senior Software Engineer - Java, Google Cloud Platform",
+      "company": "Apex Systems",
+      "url": "https://www.adzuna.com/land/ad/5998545109?se=xN57idz18RGWe_3eDzPfFg&utm_medium=api&utm_source=0991fa51&v=9F93169D2C364D520E2ED1E51BEB7B9E462D46C0"
+    },
+    {
+      "id": "5993502319",
+      "title": "Principal Software Engineer I - CI/CD - Platform Engineering Productivity",
+      "company": "Elastic",
+      "url": "https://www.adzuna.com/land/ad/5993502319?se=xN57idz18RGWe_3eDzPfFg&utm_medium=api&utm_source=0991fa51&v=DD2824A78F59623A601DCBBF4C72ECB26CFEB662"
+    },
+    {
+      "id": "5980531765",
+      "title": "Software Engineer",
+      "company": "webAI",
+      "url": "https://www.adzuna.com/land/ad/5980531765?se=xN57idz18RGWe_3eDzPfFg&utm_medium=api&utm_source=0991fa51&v=41BE5AE8429D2FADFF5FFF3B0A20B4A2B2F328F9"
+    },
+    {
+      "id": "5966895741",
+      "title": "Software Engineer",
+      "company": "Sustainment",
+      "url": "https://www.adzuna.com/details/5966895741?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5998097841",
+      "title": "Software Engineer",
+      "company": "Emerson",
+      "url": "https://www.adzuna.com/details/5998097841?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5991316867",
+      "title": "Software Engineer",
+      "company": "Coinbase",
+      "url": "https://www.adzuna.com/details/5991316867?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5968756436",
+      "title": "Software Engineer",
+      "company": "Legible Policy",
+      "url": "https://www.adzuna.com/details/5968756436?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5992379691",
+      "title": "Software Engineer",
+      "company": "Wert Group",
+      "url": "https://www.adzuna.com/details/5992379691?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5992379177",
+      "title": "Software Engineer",
+      "company": "Craftbridge Digital",
+      "url": "https://www.adzuna.com/details/5992379177?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5962559172",
+      "title": "Software Engineer",
+      "company": "SolarWinds",
+      "url": "https://www.adzuna.com/details/5962559172?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5967861420",
+      "title": "Software Engineer",
+      "company": "Q2 Software",
+      "url": "https://www.adzuna.com/details/5967861420?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "6000390895",
+      "title": "Software Developer 3",
+      "company": "Oracle Corporation",
+      "url": "https://www.adzuna.com/land/ad/6000390895?se=eMy6itz18RGq_swxeDPAhA&utm_medium=api&utm_source=0991fa51&v=E69EB4DE40DF8ABD1C7D8586F97FF66826FB2321"
+    },
+    {
+      "id": "6000390937",
+      "title": "Software Developer 2",
+      "company": "Oracle Corporation",
+      "url": "https://www.adzuna.com/land/ad/6000390937?se=eMy6itz18RGq_swxeDPAhA&utm_medium=api&utm_source=0991fa51&v=256CD8673E4C166673B01BEF272151FEAB50131A"
+    },
+    {
+      "id": "5998727977",
+      "title": "Senior Software Developer",
+      "company": "Oracle Corporation",
+      "url": "https://www.adzuna.com/land/ad/5998727977?se=eMy6itz18RGq_swxeDPAhA&utm_medium=api&utm_source=0991fa51&v=D67CC8ED93A8DCA9F58AC234A2D9646715F638A7"
+    },
+    {
+      "id": "5970617214",
+      "title": "Wireless Software Developer",
+      "company": "Cinntra Inc",
+      "url": "https://www.adzuna.com/land/ad/5970617214?se=eMy6itz18RGq_swxeDPAhA&utm_medium=api&utm_source=0991fa51&v=83D42A3AD8D2E51A35A14F478FB4EE23DFF084A0"
+    },
+    {
+      "id": "5994772061",
+      "title": "Senior Manager, Software Development & Engineering Lead (PL)",
+      "company": "Charles Schwab",
+      "url": "https://www.adzuna.com/land/ad/5994772061?se=eMy6itz18RGq_swxeDPAhA&utm_medium=api&utm_source=0991fa51&v=FEB919BC98D53E9F342069E52F05619A2C4757D7"
+    },
+    {
+      "id": "5978996928",
+      "title": "SDET- Software Developer Engineer Test - Mid-Level",
+      "company": "Judge Group, Inc.",
+      "url": "https://www.adzuna.com/land/ad/5978996928?se=eMy6itz18RGq_swxeDPAhA&utm_medium=api&utm_source=0991fa51&v=0CACCF685E3C3DAEDCA8AC0F1ED1638FC249CB21"
+    },
+    {
+      "id": "5981041986",
+      "title": "Software Developer",
+      "company": "Experis",
+      "url": "https://www.adzuna.com/details/5981041986?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5974703648",
+      "title": "Software Developer",
+      "company": "Goodwill Industries of Central Texas",
+      "url": "https://www.adzuna.com/details/5974703648?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5989598975",
+      "title": "Software Developer",
+      "company": "Craftbridge Digital",
+      "url": "https://www.adzuna.com/details/5989598975?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5998729150",
+      "title": "Senior VoIP Software Developer / Real-Time Communications Engineer",
+      "company": "Systems Integration Solutions, Inc.",
+      "url": "https://www.adzuna.com/land/ad/5998729150?se=eMy6itz18RGq_swxeDPAhA&utm_medium=api&utm_source=0991fa51&v=EF1D208AB129F7FBEB8E7687B10BE8231D8E660B"
+    },
+    {
+      "id": "5996877486",
+      "title": "Software Developer 2",
+      "company": "My3Tech",
+      "url": "https://www.adzuna.com/details/5996877486?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5995890529",
+      "title": "Software Developer 3",
+      "company": "Oracle",
+      "url": "https://www.adzuna.com/details/5995890529?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5997194182",
+      "title": "Software Developer 2",
+      "company": "Oracle",
+      "url": "https://www.adzuna.com/details/5997194182?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5996261222",
+      "title": "Software Developer 2",
+      "company": "Oracle",
+      "url": "https://www.adzuna.com/details/5996261222?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5997432173",
+      "title": "Senior Software Developer",
+      "company": "Oracle",
+      "url": "https://www.adzuna.com/details/5997432173?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5998116810",
+      "title": "Senior Software Developer",
+      "company": "Oracle",
+      "url": "https://www.adzuna.com/details/5998116810?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5999230667",
+      "title": "AI Coding Tools Expert Contributor - Software Developers & Engineers (Remote, Freelance)",
+      "company": "NewtonX",
+      "url": "https://www.adzuna.com/details/5999230667?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5977328600",
+      "title": "Software Developer - Mid-Level",
+      "company": "ManpowerGroup",
+      "url": "https://www.adzuna.com/details/5977328600?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5990582725",
+      "title": "Strategic Software Development Engineer",
+      "company": "York Spaces Systems",
+      "url": "https://www.adzuna.com/details/5990582725?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5975255766",
+      "title": "Principal Software Development Engineer",
+      "company": "Lumen",
+      "url": "https://www.adzuna.com/details/5975255766?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5971350147",
+      "title": "Senior .Net Software Developer",
+      "company": "Raag Solutions",
+      "url": "https://www.adzuna.com/details/5971350147?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5998078449",
+      "title": "Staff Software Development Engineer",
+      "company": "CVS Health",
+      "url": "https://www.adzuna.com/details/5998078449?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5969669082",
+      "title": "Engineer, Software - Graduate Development Program",
+      "company": "Celestica International LP",
+      "url": "https://www.adzuna.com/land/ad/5969669082?se=eMy6itz18RGq_swxeDPAhA&utm_medium=api&utm_source=0991fa51&v=7A3F61395DE75352D1C1214D5FB6AC3D57CB140A"
+    },
+    {
+      "id": "5971557628",
+      "title": "Software Development Engineer, Workshop Studio",
+      "company": "Amazon",
+      "url": "https://www.adzuna.com/land/ad/5971557628?se=eMy6itz18RGq_swxeDPAhA&utm_medium=api&utm_source=0991fa51&v=D1322B8629CB5CBC2B8079CBE6DB116B0E21EC41"
+    },
+    {
+      "id": "5991065174",
+      "title": "Autonomy Software Engineer – Software Development",
+      "company": "York Spaces Systems",
+      "url": "https://www.adzuna.com/details/5991065174?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5986464696",
+      "title": "Staff Software Development Engineer - Android",
+      "company": "CVS Health",
+      "url": "https://www.adzuna.com/details/5986464696?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5998074900",
+      "title": "Senior Manager, Software Development & Engineering",
+      "company": "Charles Schwab",
+      "url": "https://www.adzuna.com/details/5998074900?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5981040699",
+      "title": "Senior Principal Software Developer - IC5",
+      "company": "Oracle Corporation",
+      "url": "https://www.adzuna.com/details/5981040699?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5981934474",
+      "title": "Software Developer (Data Ingestion) Authmind",
+      "company": "IBM",
+      "url": "https://www.adzuna.com/details/5981934474?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5999028462",
+      "title": "Remote Software Developer ($200/hr)",
+      "company": "Turing",
+      "url": "https://www.adzuna.com/details/5999028462?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5973565856",
+      "title": "Software Development Engineer - Silicon Development Infrastructure",
+      "company": "Amazon",
+      "url": "https://www.adzuna.com/land/ad/5973565856?se=eMy6itz18RGq_swxeDPAhA&utm_medium=api&utm_source=0991fa51&v=E81871C1935CC00C387E1E0C6D2BA85B0C2523B5"
+    },
+    {
+      "id": "5992220861",
+      "title": "Software Development Engineer II, System Health",
+      "company": "Amazon",
+      "url": "https://www.adzuna.com/land/ad/5992220861?se=eMy6itz18RGq_swxeDPAhA&utm_medium=api&utm_source=0991fa51&v=E40624D8F9D4C768A4C59FCEA94067A7F953E63B"
+    },
+    {
+      "id": "5992068209",
+      "title": "Software Development Engineer, Flex Offer Journey",
+      "company": "Amazon Flex",
+      "url": "https://www.adzuna.com/land/ad/5992068209?se=eMy6itz18RGq_swxeDPAhA&utm_medium=api&utm_source=0991fa51&v=479A7B697B39AAD1CE47C4644B2AFC7CE3F3C076"
+    },
+    {
+      "id": "5964771397",
+      "title": "Entry Level Software Developer-Different locations",
+      "company": "IBM",
+      "url": "https://www.adzuna.com/details/5964771397?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5994797181",
+      "title": "Senior Software Developer - Healthcare Education Platform",
+      "company": "Oracle",
+      "url": "https://www.adzuna.com/details/5994797181?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5988264055",
+      "title": "Full Stack Software Developer - Java & .NET",
+      "company": "Cognizant",
+      "url": "https://www.adzuna.com/details/5988264055?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5999248328",
+      "title": "Software Development Engineer- Product Reliability Engineering",
+      "company": "Visa",
+      "url": "https://www.adzuna.com/details/5999248328?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5989718421",
+      "title": "Full‑Stack Software Developer (FC-50024371)",
+      "company": "Cirrus Logic",
+      "url": "https://www.adzuna.com/details/5989718421?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5995877229",
+      "title": "Software Development Engineer, AWS Vulnerability Management (AVM)",
+      "company": "Amazon",
+      "url": "https://www.adzuna.com/land/ad/5995877229?se=eMy6itz18RGq_swxeDPAhA&utm_medium=api&utm_source=0991fa51&v=171D40A7477722087F79A8178259239B27FD5B75"
+    },
+    {
+      "id": "5978627720",
+      "title": "Lead Director Software Development Engineering Payment Integrity",
+      "company": "CVS Health",
+      "url": "https://www.adzuna.com/details/5978627720?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5979860584",
+      "title": "SDET- Software Developer Engineer Test - Mid-Level",
+      "company": "ManpowerGroup",
+      "url": "https://www.adzuna.com/details/5979860584?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5977334831",
+      "title": "Senior Software Developer | Oracle Database Platform Engineering",
+      "company": "Oracle",
+      "url": "https://www.adzuna.com/details/5977334831?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5979980897",
+      "title": "Software Development Engineer - Security, Enterprise Technology Services",
+      "company": "Apple",
+      "url": "https://www.adzuna.com/details/5979980897?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5994381748",
+      "title": "Software Development Manager, Privacy Science / Data Categorization Products",
+      "company": "Amazon",
+      "url": "https://www.adzuna.com/land/ad/5994381748?se=eMy6itz18RGq_swxeDPAhA&utm_medium=api&utm_source=0991fa51&v=7A2DA9C993E683E9407C2B892811E60EC4252CDA"
+    },
+    {
+      "id": "5989806280",
+      "title": "Senior Principal Software Developer/Architect - Digital Ambulance (IC5)",
+      "company": "Oracle",
+      "url": "https://www.adzuna.com/details/5989806280?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5967726757",
+      "title": "Full Stack Engineer",
+      "company": "Co-Intelligence Labs",
+      "url": "https://www.adzuna.com/details/5967726757?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5964588260",
+      "title": "Full Stack Engineer",
+      "company": "Hire Tomorrow",
+      "url": "https://www.adzuna.com/details/5964588260?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5991018647",
+      "title": "Full Stack Engineer",
+      "company": "Sonar",
+      "url": "https://www.adzuna.com/details/5991018647?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5996249524",
+      "title": "Full Stack Engineer",
+      "company": "Charles Schwab",
+      "url": "https://www.adzuna.com/details/5996249524?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5967656834",
+      "title": "Junior Full Stack Engineer",
+      "company": "Co-Intelligence Labs",
+      "url": "https://www.adzuna.com/details/5967656834?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5977119052",
+      "title": ".Net Full-stack Engineer",
+      "company": "ZipStaff",
+      "url": "https://www.adzuna.com/details/5977119052?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5966080666",
+      "title": "Staff Full-stack Engineer",
+      "company": "Capital One",
+      "url": "https://www.adzuna.com/details/5966080666?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5977323267",
+      "title": "Full Stack Engineer, WhatsApp",
+      "company": "Meta",
+      "url": "https://www.adzuna.com/details/5977323267?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5976263790",
+      "title": "Actimize Full-stack Engineer",
+      "company": "Huntington National Bank",
+      "url": "https://www.adzuna.com/details/5976263790?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5973087451",
+      "title": "AI Full stack Engineer",
+      "company": "Cognizant",
+      "url": "https://www.adzuna.com/details/5973087451?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5991300344",
+      "title": "Mid-level Full Stack Java Engineer",
+      "company": "Charles Schwab",
+      "url": "https://www.adzuna.com/land/ad/5991300344?se=kDFyjdz18RGMMv6F_Qnp9Q&utm_medium=api&utm_source=0991fa51&v=AA58372066E4C85F97059EE63920E0C6F8EC75D3"
+    },
+    {
+      "id": "5995395252",
+      "title": "Full-Stack Engineer w/ AI",
+      "company": "Shree Narayani Networking Solutions Pvt Ltd",
+      "url": "https://www.adzuna.com/details/5995395252?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5979846744",
+      "title": "Full - Stack Engineer 5 (Remote - Eligible)",
+      "company": "Capital One",
+      "url": "https://www.adzuna.com/details/5979846744?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5986462430",
+      "title": "Full-stack Engineer 5 - Shopping (Remote-Eligible)",
+      "company": "Capital One",
+      "url": "https://www.adzuna.com/details/5986462430?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5996247174",
+      "title": "Staff full- Stack Engineer (Remote Eligible) - Director IC",
+      "company": "Capital One",
+      "url": "https://www.adzuna.com/details/5996247174?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5986462558",
+      "title": "Full-stack Engineer 4, Shopping Tech (Remote - Eligible)",
+      "company": "Capital One",
+      "url": "https://www.adzuna.com/details/5986462558?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5998761650",
+      "title": "Junior Data Scientist/Junior Full-Stack Engineer – Remote",
+      "company": "SynergisticIT",
+      "url": "https://www.adzuna.com/details/5998761650?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5996234539",
+      "title": "Senior Full Stack .NET Engineer, Team Lead Advisor Services Technology",
+      "company": "Charles Schwab",
+      "url": "https://www.adzuna.com/land/ad/5996234539?se=kDFyjdz18RGMMv6F_Qnp9Q&utm_medium=api&utm_source=0991fa51&v=2B096D7D689460EE90E7AC930808FA9C905F96F5"
+    },
+    {
+      "id": "5996890207",
+      "title": "Full-Stack Software Engineer",
+      "company": "Shree Narayani Networking Solutions Pvt Ltd",
+      "url": "https://www.adzuna.com/details/5996890207?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5995541984",
+      "title": "Full-Stack Software Engineer",
+      "company": "True Talent Solutions Partners",
+      "url": "https://www.adzuna.com/details/5995541984?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5970066571",
+      "title": "Full-Stack Software Engineer",
+      "company": "TerraFirma",
+      "url": "https://www.adzuna.com/details/5970066571?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5981247310",
+      "title": "Full Stack Platform Engineer",
+      "company": "eBay",
+      "url": "https://www.adzuna.com/details/5981247310?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5999904180",
+      "title": "Senior Director, Full-stack Engineer (Remote-Eligible) - Global Payment Network",
+      "company": "Capital One",
+      "url": "https://www.adzuna.com/details/5999904180?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5989683905",
+      "title": "Senior Full Stack Java Engineer",
+      "company": "Tektend LLC",
+      "url": "https://www.adzuna.com/details/5989683905?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5996742186",
+      "title": "Senior Full Stack Software Engineer",
+      "company": "Thermon",
+      "url": "https://www.adzuna.com/details/5996742186?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5994795620",
+      "title": "Senior Full Stack Software Engineer",
+      "company": "Maximus",
+      "url": "https://www.adzuna.com/details/5994795620?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5981925193",
+      "title": "Junior Full Stack Java Engineer",
+      "company": "Charles Schwab",
+      "url": "https://www.adzuna.com/details/5981925193?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5981247295",
+      "title": "Lead Full Stack Platform Engineer",
+      "company": "eBay",
+      "url": "https://www.adzuna.com/details/5981247295?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5991317887",
+      "title": "Mid-level Full Stack Java Engineer",
+      "company": "Charles Schwab",
+      "url": "https://www.adzuna.com/details/5991317887?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5979959432",
+      "title": "Senior Full-Stack Java Engineer (CX domain)",
+      "company": "Miratech",
+      "url": "https://www.adzuna.com/details/5979959432?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5991331742",
+      "title": "Full Stack Software Engineer II - C#, .NET, Angular",
+      "company": "Nelnet",
+      "url": "https://www.adzuna.com/details/5991331742?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5996098750",
+      "title": "Senior Full-Stack AI Product Engineer",
+      "company": "Zipporin",
+      "url": "https://www.adzuna.com/details/5996098750?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5972690965",
+      "title": "Founding Engineer - Full-Stack",
+      "company": "Vantheon",
+      "url": "https://www.adzuna.com/details/5972690965?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5962562242",
+      "title": "Senior Engineer, Full Stack",
+      "company": "Aspira",
+      "url": "https://www.adzuna.com/details/5962562242?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5970712375",
+      "title": "Full Stack Forward Deployed Engineering Manager",
+      "company": "Accenture",
+      "url": "https://www.adzuna.com/details/5970712375?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5979847430",
+      "title": "Sr. Full Stack .NET Engineer, Team Lead_Advisor Services Technology",
+      "company": "Charles Schwab",
+      "url": "https://www.adzuna.com/details/5979847430?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5963075646",
+      "title": "Lead / Principal Engineer - Full Stack",
+      "company": "Sahaj Software",
+      "url": "https://www.adzuna.com/details/5963075646?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5996249563",
+      "title": "Full Stack Test Automation Engineer_Data-Services-UI",
+      "company": "Charles Schwab",
+      "url": "https://www.adzuna.com/details/5996249563?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5971200532",
+      "title": "Forward-Deployed Engineer, Full-Stack Software",
+      "company": "Noda Ai",
+      "url": "https://www.adzuna.com/details/5971200532?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5981040697",
+      "title": "Senior Software Engineer (Full-Stack / AI-Native)",
+      "company": "Zinda Law Group",
+      "url": "https://www.adzuna.com/details/5981040697?utm_medium=api&utm_source=0991fa51"
+    },
+    {
+      "id": "5995635029",
+      "title": "Platform Engineering Coach (Army Software Factory)",
+      "company": "Akima, LLC",
+      "url": "https://www.adzuna.com/land/ad/5995635029?se=kDFyjdz18RGMMv6F_Qnp9Q&utm_medium=api&utm_source=0991fa51&v=6ED96B71368F8D2DCB3CB667BB3F7A05F3E97590"
+    },
+    {
+      "id": "5989355920",
+      "title": "Staff Software Engineer",
+      "company": "Procore Technologies",
+      "url": "https://www.adzuna.com/details/5989355920?utm_medium=api&utm_source=0991fa51"
+    }
+  ]
+}
