@@ -9,11 +9,23 @@ from dotenv import load_dotenv
 load_dotenv()
 
 
-def env(name: str, default: str = "") -> str:
-    """Read an env var, ignoring inline comments and unfilled template values."""
-    value = os.getenv(name, "").split(" #")[0].strip()
-    return default if not value or value.startswith("your_") else value
+def _get_secret(name: str) -> str:
+    """Fallback to Streamlit Cloud secrets when running deployed."""
+    try:
+        import streamlit as st
 
+        if name in st.secrets:
+            return str(st.secrets[name])
+    except Exception:
+        pass
+    return ""
+
+
+def env(name: str, default: str = "") -> str:
+    """Read an env var (or Streamlit secret), ignoring inline comments and unfilled template values."""
+    raw = os.getenv(name) or _get_secret(name)
+    value = raw.split(" #")[0].strip()
+    return default if not value or value.startswith("your_") else value
 
 # Confidence tags: based on how many postings support a finding.
 HIGH_CONFIDENCE_MIN = 25
